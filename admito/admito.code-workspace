@@ -1,7 +1,0 @@
-{
-  "folders": [
-    { "name": "Admito Frontend", "path": "frontend" },
-    { "name": "Admito Backend", "path": "backend" }
-  ],
-  "settings": { "java.configuration.updateBuildConfiguration": "automatic" }
-}
